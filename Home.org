@@ -1,3 +1,9 @@
 欢迎来到 guixcn guix-channel wiki!
 
 此 wiki 主要用于提供 https://github.com/guixcn/guix-channel 频道相关信息。
+
+* 联系方式
+
+IRC: #guixcn on Libera.chat
+Telegram: https://t.me/guixcn
+Matrix: #guixcn:matrix.org

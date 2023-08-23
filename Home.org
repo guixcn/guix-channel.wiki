@@ -4,6 +4,6 @@
 
 * 联系方式
 
-IRC: #guixcn on Libera.chat
-Telegram: https://t.me/guixcn
-Matrix: #guixcn:matrix.org
+- IRC: #guixcn on Libera.chat
+- Telegram: https://t.me/guixcn
+- Matrix: #guixcn:matrix.org

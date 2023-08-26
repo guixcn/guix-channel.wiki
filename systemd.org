@@ -1,0 +1,7 @@
+@Z572 打包了 systemd, 准备空余时间尝试制作 systemd 作为 PID1 的 guix system, 为了证明 guix 的自由性和可扩展性。
+
+* 当前状态
+- [X] 打包 systemd
+- [ ] systemd service
+- [ ] systemd initrd
+- [ ] systemd-boot
